@@ -4,7 +4,7 @@
   </a>
   <div class="card-body">
     <h5 class="card-title text-center text-uppercase">{{ produto.title }}</h5>
-    <p class="card-text text-center text-success fw-bold">{{ produto.price | currency:'BRL' }}</p>
+    <p class="card-text text-center text-success fw-bold">R$ {{ formatarPreco(produto.price)  }} </p>
     <button routerLink="/detalhe-produto/{{ produto.id }}" class="btn btn-primary w-100">Ver Detalhes</button>
   </div>
 </div>

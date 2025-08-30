@@ -11,4 +11,8 @@ import { CommonModule } from '@angular/common';
 })
 export class CardProdutoComponent {
   @Input() produto!: Iproduto;
+
+  formatarPreco(preco: number): string {
+    return preco.toFixed(2).replace('.', ',');
+  }
 }

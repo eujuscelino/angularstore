@@ -3,11 +3,10 @@ import { CarrinhoService } from './../../services/carrinho.service';
 import { ProdutoService } from './../../services/produto.service';
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-import { CurrencyPipe } from '@angular/common';
 
 @Component({
   selector: 'app-detalhe-produto',
-  imports: [CurrencyPipe],
+  imports: [],
   templateUrl: './detalhe-produto.component.html',
   styleUrl: './detalhe-produto.component.css',
 })
@@ -29,5 +28,9 @@ export class DetalheProdutoComponent implements OnInit {
 
   adicionarAoCarrinho() {
     this.carrinhoService.adicionarProduto(this.produto);
+  }
+
+  formatarPreco(preco: number): string {
+    return preco.toFixed(2).replace('.', ',');
   }
 }

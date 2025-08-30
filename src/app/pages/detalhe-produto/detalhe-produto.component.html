@@ -6,7 +6,7 @@
     <div class="col-md-6">
       <h2 class="text-uppercase">{{ produto.title }}</h2>
       <p>{{ produto.description }}</p>
-      <p class="text-success fw-bold fs-4">{{ produto.price | currency:'BRL' }}</p>
+      <p class="text-success fw-bold fs-4">R$ {{ formatarPreco(produto.price) }} </p>
       <button class="btn btn-primary mt-3 w-100" (click)="adicionarAoCarrinho()">Adicionar ao Carrinho</button>
     </div>
   </div>
