@@ -1,0 +1,27 @@
+.card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.2);
+  }
+
+  .card-img-top {
+    border-top-left-radius: 0.25rem;
+    border-top-right-radius: 0.25rem;
+  }
+
+  .card-title {
+    font-weight: 600;
+    font-size: 1rem;
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+  }
+
+  button {
+    font-weight: 500;
+  }
+}

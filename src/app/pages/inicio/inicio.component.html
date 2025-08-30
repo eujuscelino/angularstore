@@ -1,0 +1,14 @@
+<div class="mb-3">
+  <input type="text" class="form-control" placeholder="Buscar produtos" [formControl]="buscaControl">
+</div>
+
+<div class="row g-3">
+  <div class="col-md-3 col-sm-6" *ngFor="let produto of produtosFiltrados">
+    <app-card-produto [produto]="produto"></app-card-produto>
+  </div>
+</div>
+
+<div *ngIf="carregando" class="text-center mt-3">
+  <div class="spinner-border text-primary" role="status"></div>
+  <p>Carregando produtos...</p>
+</div>

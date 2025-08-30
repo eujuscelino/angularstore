@@ -1,0 +1,20 @@
+<div class="container mt-4" style="max-width:500px;">
+  <form [formGroup]="formularioCheckout" (ngSubmit)="finalizarCompra()">
+    <input formControlName="nomeCompleto" placeholder="Nome Completo" class="form-control mb-2">
+    <div *ngIf="formularioCheckout.get('nomeCompleto')?.invalid && formularioCheckout.get('nomeCompleto')?.touched" class="text-danger small mb-2">
+      Nome é obrigatório e deve ter ao menos 3 caracteres.
+    </div>
+
+    <input formControlName="email" placeholder="E-mail" class="form-control mb-2">
+    <div *ngIf="formularioCheckout.get('email')?.invalid && formularioCheckout.get('email')?.touched" class="text-danger small mb-2">
+      Informe um e-mail válido.
+    </div>
+
+    <input formControlName="endereco" placeholder="Endereço" class="form-control mb-2">
+    <div *ngIf="formularioCheckout.get('endereco')?.invalid && formularioCheckout.get('endereco')?.touched" class="text-danger small mb-2">
+      Endereço é obrigatório.
+    </div>
+
+    <button type="submit" [disabled]="formularioCheckout.invalid" class="btn btn-success w-100 mt-2">Finalizar Compra</button>
+  </form>
+</div>

@@ -1,0 +1,8 @@
+<div class="card mb-3 shadow-sm rounded">
+  <img [src]="produto.images[0]" class="card-img-top" style="height:200px; object-fit:cover;" alt="{{ produto.title }}">
+  <div class="card-body">
+    <h5 class="card-title text-center text-uppercase">{{ produto.title }}</h5>
+    <p class="card-text text-center text-success fw-bold">{{ produto.price | currency:'BRL' }}</p>
+    <button routerLink="/detalhe-produto/{{ produto.id }}" class="btn btn-primary w-100">Ver Detalhes</button>
+  </div>
+</div>

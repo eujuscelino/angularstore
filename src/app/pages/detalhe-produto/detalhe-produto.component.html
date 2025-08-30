@@ -1,0 +1,13 @@
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-md-6">
+      <img [src]="produto.images[0]" class="img-fluid rounded mb-3" alt="{{ produto.title }}">
+    </div>
+    <div class="col-md-6">
+      <h2 class="text-uppercase">{{ produto.title }}</h2>
+      <p>{{ produto.description }}</p>
+      <p class="text-success fw-bold fs-4">{{ produto.price | currency:'BRL' }}</p>
+      <button class="btn btn-primary mt-3 w-100" (click)="adicionarAoCarrinho()">Adicionar ao Carrinho</button>
+    </div>
+  </div>
+</div>
